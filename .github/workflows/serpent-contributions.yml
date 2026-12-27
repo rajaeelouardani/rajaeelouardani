@@ -1,6 +1,6 @@
-# Dessine le graphique de contributions en jeu du serpent, affiché dans le README.
+# Dessine chaque jour les graphiques du README : le rallye des contributions, l'activité, les technologies et le serpent.
 # Les images sont publiées sur la branche "output", seule branche que ce workflow modifie.
-name: Serpent des contributions
+name: Graphiques du profil
 
 on:
   schedule:
@@ -12,13 +12,22 @@ on:
 permissions:
   contents: write
 
-concurrency: serpent-contributions
+concurrency: graphiques-profil
 
 jobs:
-  serpent:
+  graphiques:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Dessiner les graphiques
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node scripts/graphiques.mjs "$GITHUB_REPOSITORY_OWNER" dist
+
       - uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
         with:
           github_user_name: ${{ github.repository_owner }}
@@ -35,5 +44,5 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add .
-          git commit -q -m 'Mettre à jour le serpent des contributions'
+          git commit -q -m 'Mettre à jour les graphiques du profil'
           git push -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output
