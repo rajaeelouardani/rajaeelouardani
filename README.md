@@ -1,6 +1,9 @@
 <p>
 <a href="https://rajaeelouardani.vercel.app/fr">
-  <img src="assets/banniere.svg" width="100%" alt="Rajae Elouardani, développeuse web full stack. Next.js, React.js, Node.js et agents IA. Meknès, Maroc, depuis 2021." />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/banniere-3d-fixe.webp" />
+    <img src="assets/banniere-3d.webp" width="100%" alt="Rajae Elouardani, développeuse web full stack. Next.js, React.js, Node.js et agents IA. Meknès, Maroc, depuis 2021." />
+  </picture>
 </a>
 </p>
 
@@ -19,6 +22,10 @@ Je conçois et je livre des plateformes web, de l’idée à la mise en producti
 - **Langues :** arabe, français et anglais
 
 *Full stack web developer in Morocco since 2021, working remotely in English, French and Arabic. [See my portfolio in English](https://rajaeelouardani.vercel.app).*
+
+<p align="center"><img src="https://raw.githubusercontent.com/rajaeelouardani/rajaeelouardani/output/rallye.svg" width="100%" alt="Une voiture de rallye longe mes contributions de l’année, représentées en blocs 3D, de Casablanca à Rabat" /></p>
+
+En avril 2026, j’ai remporté le [RIDUGE](https://rajaeelouardani.vercel.app/fr/honors/riduge-2026) avec Imane Halif : 9 villes du Maroc en 4 jours, dans la voiture n° 9. Ici, elle traverse mon année de code, et la piste est redessinée chaque jour.
 
 ## Projets
 
@@ -89,40 +96,33 @@ Je conçois et je livre des plateformes web, de l’idée à la mise en producti
   </tr>
 </table>
 
-J’ai aussi travaillé pour [IT Blaaan](https://www.itblaaan.com/fr), [EcoClean Emden](https://www.ecocleanemden.de/de) (Allemagne), [AHD VRD](https://www.ahd-vrd.com/), [Eco Rénovation](https://eco-renovation-toiture.com/) et l’[Hôtel Le Rochegude](https://rajaeelouardani.vercel.app/fr/projects/20) (France). **[Voir tous les projets](https://rajaeelouardani.vercel.app/fr/projects)**
+J’ai aussi travaillé pour [IT Blaaan](https://www.itblaaan.com/fr), [EcoClean Emden](https://www.ecocleanemden.de/de) (Allemagne), [AHD VRD](https://www.ahd-vrd.com/), [Eco Rénovation](https://eco-renovation-toiture.com/), l’[Hôtel Le Rochegude](https://rajaeelouardani.vercel.app/fr/projects/20) (France), le restaurant [Opium](https://rajaeelouardani.vercel.app/fr/projects/16) (Portugal), [HC Piscines](https://rajaeelouardani.vercel.app/fr/projects/18), [CoursAdis](https://rajaeelouardani.vercel.app/fr/projects/13), [Mcovery](https://rajaeelouardani.vercel.app/fr/projects/10), [Smart Tourism Ifrane](https://rajaeelouardani.vercel.app/fr/projects/21), [HydroPlanner](https://rajaeelouardani.vercel.app/fr/projects/25), [HopStep](https://rajaeelouardani.vercel.app/fr/projects/26) et [Ghilla Maroc](https://rajaeelouardani.vercel.app/fr/projects/1). **[Voir tous les projets](https://rajaeelouardani.vercel.app/fr/projects)**
 
-## Technologies
+## Mes technologies
 
-<p align="center">
-  <img src="assets/stack/typescript.svg" width="40" height="40" alt="TypeScript" title="TypeScript" />
-  <img src="assets/stack/nextjs.svg" width="40" height="40" alt="Next.js" title="Next.js" />
-  <img src="assets/stack/react.svg" width="40" height="40" alt="React" title="React" />
-  <img src="assets/stack/tailwind.svg" width="40" height="40" alt="Tailwind CSS" title="Tailwind CSS" />
-  <img src="assets/stack/threejs.svg" width="40" height="40" alt="Three.js" title="Three.js" />
-  <img src="assets/stack/nodejs.svg" width="40" height="40" alt="Node.js" title="Node.js" />
-  <img src="assets/stack/express.svg" width="40" height="40" alt="Express" title="Express" />
-  <img src="assets/stack/nestjs.svg" width="40" height="40" alt="NestJS" title="NestJS" />
-  <img src="assets/stack/python.svg" width="40" height="40" alt="Python" title="Python" />
-  <img src="assets/stack/postgresql.svg" width="40" height="40" alt="PostgreSQL" title="PostgreSQL" />
-  <img src="assets/stack/mysql.svg" width="40" height="40" alt="MySQL" title="MySQL" />
-  <img src="assets/stack/prisma.svg" width="40" height="40" alt="Prisma" title="Prisma" />
-  <img src="assets/stack/docker.svg" width="40" height="40" alt="Docker" title="Docker" />
-  <img src="assets/stack/github-actions.svg" width="40" height="40" alt="GitHub Actions" title="GitHub Actions" />
-  <img src="assets/stack/nginx.svg" width="40" height="40" alt="Nginx" title="Nginx" />
-  <img src="assets/stack/n8n.svg" width="40" height="40" alt="n8n" title="n8n" />
-  <img src="assets/stack/ollama.svg" width="40" height="40" alt="Ollama" title="Ollama" />
-  <img src="assets/stack/figma.svg" width="40" height="40" alt="Figma" title="Figma" />
-</p>
+Mon clavier compte 229 touches : les langages, les outils et les compétences que j’utilise.
 
-| Domaine | Outils |
-|:--|:--|
-| **Front-end** | TypeScript, Next.js, React.js, Redux, Tailwind CSS, shadcn/ui, Three.js, React Native |
-| **Back-end** | Node.js, Express, NestJS, REST, GraphQL, JWT, Stripe |
-| **Données** | PostgreSQL, MySQL, MongoDB, Redis, Prisma, Drizzle, Sequelize |
-| **IA et automatisation** | Agents IA, LLM, RAG, Ollama, n8n, Python |
-| **Mise en production** | Docker, GitHub Actions, Nginx, Linux, Coolify, Vercel |
-| **Tests** | Vitest, Playwright, Jest |
-| **Création** | Figma, Photoshop, Lightroom, Premiere Pro, After Effects |
+<img src="assets/clavier/languages.svg" width="100%" alt="Langages : TypeScript, JavaScript, HTML5, CSS, SCSS, Python, PHP, Java, C, C++, PL/pgSQL, Bash / Shell, PowerShell, Markdown / MDX" />
+<img src="assets/clavier/frontend.svg" width="100%" alt="Front-end et mobile : Next.js, React.js, Redux.js, React Query, React Hook Form, Tailwind CSS, shadcn/ui, Radix UI, Ant Design, Bootstrap, Framer Motion, Three.js, React Three Fiber, Recharts, Leaflet, Google Maps API, Sonner, Svelte, jQuery, Vite, CSS Sprites, React Native, Expo" />
+<img src="assets/clavier/backend.svg" width="100%" alt="Back-end et API : Node.js, Express.js, NestJS, REST API, GraphQL, SSE / Data Streaming, JWT, RBAC, Better Auth, WebAuthn, Zod, node-cron, Stripe, Nodemailer, Resend, Social Media APIs, PDF.js, QR Code" />
+<img src="assets/clavier/databases.svg" width="100%" alt="Bases de données et ORM : PostgreSQL, PostGIS, MySQL, MongoDB, SQLite, Redis, Prisma ORM, Drizzle ORM, Sequelize.js, Meilisearch, AWS S3" />
+<img src="assets/clavier/cms.svg" width="100%" alt="CMS et contenu : WordPress, Elementor, WooCommerce, Strapi, Ghost, Handlebars" />
+<img src="assets/clavier/devops.svg" width="100%" alt="DevOps, cloud et déploiement : Docker, Docker Compose, Kubernetes, Helm, CI/CD, GitHub Actions, GitLab CI, Jenkins, Nginx, Traefik, Coolify, Vercel, Cloudflare, AWS, Terraform, Ansible, Tailscale, Linux, Ubuntu, Linux Users &amp; Permissions, DNS Configuration, Command Line (CLI), VMware, Wireshark" />
+<img src="assets/clavier/testing.svg" width="100%" alt="Tests et qualité : Vitest, Playwright, Jest, Postman, ESLint, Prettier, Husky" />
+<img src="assets/clavier/design.svg" width="100%" alt="Design, photo et vidéo : Figma, Adobe XD, Adobe Photoshop, Adobe Illustrator, Adobe InDesign, Adobe Lightroom, Adobe Premiere Pro, Adobe After Effects, Canva, Blender, CapCut, Filmora, OBS Studio" />
+<img src="assets/clavier/workspace.svg" width="100%" alt="Outils de travail : Git, GitHub, GitHub Projects, Trello, Jira, Slack, pnpm, Visual Studio Code, Jupyter, Enterprise Architect, Metadata Editor, XAMPP, Emacs, Dev C++, Code::Blocks, Arduino IDE" />
+<img src="assets/clavier/ia.svg" width="100%" alt="Intelligence artificielle : AI Agents, LLM, Generative AI, RAG, Hybrid Search (BM25), Embeddings (bge-m3), Chatbots, NLP, Prompt Engineering, Function Calling, Structured Outputs (JSON), LLM Evaluation, MCP, OpenAI API, OpenRouter, Google Gemini, Ollama, Qwen 2.5, Llama 3.2, FastAPI, Workflow Automation, n8n, Claude Code, Cursor, ChatGPT, OCR (Tesseract.js), AI Image Generation, AI Translation, Multilingual NLP (Darija), Semantic Matching, Image Processing, Machine Learning, 3D Tours from Photos, AI Data Collection, AI &amp; Rule of Law" />
+
+<details>
+<summary><b>Voir aussi mes compétences en gestion, marketing et création, et mon savoir-être</b></summary>
+<br />
+
+<img src="assets/clavier/metiers.svg" width="100%" alt="Métiers et méthodes : Front-End Development, Back-End Development, Software Infrastructure, API &amp; Automation, Responsive Web Design, User Experience (UX), User Interface Design, SEO, GEO, E-commerce, Blockchain, Smart Contracts, Digital Health, Cybersecurity, Open-Source Software, Big Data, Data Management &amp; Metadata, Algorithms, Robotics, Unified Modeling Language (UML), Project Management, Project Delivery, Technology Roadmapping, Turning Ideas into Web Projects, Agile Methodologies, Scrum, Lean Six Sigma, Design Thinking, Business Model Canvas, Business Process Model and Notation, Business Plan, Business Strategy, Business Analysis, Entrepreneurship, Digital Marketing, Marketing Strategy, Social Media Management, Visual Identity &amp; Branding, Graphic Design, Photography, Videography, Video Editing, Event Management" />
+<img src="assets/clavier/humain.svg" width="100%" alt="Savoir-être : Leadership, Team Leadership, Teamwork, Problem Solving, Time Management, Analytical Skills, Communication, Public Speaking, Public Relations, Presentation Skills, Training &amp; Mentoring, Partnership Management, Negotiation, Collaboration, Critical Thinking, Creativity, Initiative, Empathy, Active Listening" />
+
+</details>
+
+<p align="center"><img src="https://raw.githubusercontent.com/rajaeelouardani/rajaeelouardani/output/technologies.svg" width="100%" alt="Projets par technologie et dépôts par langage principal" /></p>
 
 ## Distinctions
 
@@ -135,11 +135,16 @@ J’ai aussi travaillé pour [IT Blaaan](https://www.itblaaan.com/fr), [EcoClean
 | 2025 | **Prix du DeepTech Startup Challenge** (Tamwilcom), avec MedChain |
 | 2023 | **Prix Attijariwafa Bank et Citi Bank** à la compétition nationale d’INJAZ Al-Maghrib |
 
-Certifications : Linux Essentials (LPI), Generative AI Fundamentals (AWS), Oracle MySQL Explorer, Scrum Fundamentals. **[Voir tout mon parcours](https://rajaeelouardani.vercel.app/fr/about)**
+Certifications : Linux Essentials (LPI), Generative AI Fundamentals (AWS), Oracle MySQL Explorer, Scrum Fundamentals, AI and the Rule of Law (Oxford), Responsive Web Design (freeCodeCamp). **[Voir tout mon parcours](https://rajaeelouardani.vercel.app/fr/about)**
 
 ## Activité sur GitHub
 
-La plupart de mes dépôts sont privés. Mes premiers projets, dès 2021, sont sur mon ancien compte [@Jiksaww](https://github.com/Jiksaww).
+| Compte | Depuis | Contenu |
+|:--|:--|:--|
+| [@rajaeelouardani](https://github.com/rajaeelouardani) | mai 2025 | 49 dépôts, dont 47 privés |
+| [@Jiksaww](https://github.com/Jiksaww) | octobre 2021 | Mes premiers projets : ALX, C, Shell, Python, HTML |
+
+<p align="center"><img src="https://raw.githubusercontent.com/rajaeelouardani/rajaeelouardani/output/activite.svg" width="100%" alt="Mes contributions par mois et par jour de la semaine" /></p>
 
 <p align="center">
   <picture>
