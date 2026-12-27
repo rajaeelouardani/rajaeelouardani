@@ -2,7 +2,7 @@
 <a href="https://rajaeelouardani.vercel.app/fr">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/banniere-3d-fixe.webp" />
-    <img src="assets/banniere-3d.webp" width="100%" alt="Rajae Elouardani, développeuse web full stack. Next.js, React.js, Node.js et agents IA. Meknès, Maroc, depuis 2021." />
+    <img src="assets/banniere-3d.webp" width="100%" alt="Photo de Rajae Elouardani et logo RE, développeuse web full stack. Next.js, React.js, Node.js et agents IA. Meknès, Maroc, depuis 2021." />
   </picture>
 </a>
 </p>
@@ -13,6 +13,8 @@
   <a href="https://www.linkedin.com/in/rajae-elouardani-577892225"><img src="assets/boutons/linkedin.svg" height="40" alt="LinkedIn" /></a>
   <a href="https://www.instagram.com/rajaeelouardani/"><img src="assets/boutons/instagram.svg" height="40" alt="Instagram" /></a>
 </p>
+
+<h1 align="center">Rajae Elouardani · رجاء الورداني</h1>
 
 Je conçois et je livre des plateformes web, de l’idée à la mise en production, et j’y intègre des agents IA. Je suis aussi photographe, vidéaste et designer.
 
