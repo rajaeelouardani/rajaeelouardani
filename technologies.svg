@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" role="img" aria-labelledby="t d">
+<title id="t">Mes technologies</title><desc id="d">Projets par technologie : Next.js 19, Tailwind CSS 15, React 14, TypeScript 14, IA et LLM 8, JavaScript 8, Node.js 7, PostgreSQL 4. Dépôts par langage principal : TypeScript 37, JavaScript 8, Java 1, HTML 1.</desc>
+<defs><radialGradient id="fond" cx=".7" cy="0" r="1"><stop stop-color="#0f2350"/><stop offset=".6" stop-color="#060a14"/><stop offset="1" stop-color="#030508"/></radialGradient></defs>
+<style>text{font-family:-apple-system,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;fill:#fff}.d{fill:#b4bccb}</style>
+<rect x=".5" y=".5" width="1199" height="479" rx="24" fill="url(#fond)" stroke="#1d2b47"/>
+<text x="56" y="70" font-size="28" font-weight="700">Projets par technologie</text>
+<text x="56" y="99" font-size="18" class="d">35 sites et plateformes de mon portfolio</text>
+<text x="178" y="152" font-size="19" text-anchor="end">Next.js</text><path fill="#6ba4ff" d="M192 136l7 -7h380l-7 7z"/><path fill="#1a3f8c" d="M572 136l7 -7v20l-7 7z"/><path fill="#2f6ff0" d="M192 136h380v20h-380z"/><text x="589" y="152" font-size="19" font-weight="700">19</text>
+<text x="178" y="191" font-size="19" text-anchor="end">Tailwind CSS</text><path fill="#6ba4ff" d="M192 175l7 -7h300l-7 7z"/><path fill="#1a3f8c" d="M492 175l7 -7v20l-7 7z"/><path fill="#2f6ff0" d="M192 175h300v20h-300z"/><text x="509" y="191" font-size="19" font-weight="700">15</text>
+<text x="178" y="230" font-size="19" text-anchor="end">React</text><path fill="#6ba4ff" d="M192 214l7 -7h280l-7 7z"/><path fill="#1a3f8c" d="M472 214l7 -7v20l-7 7z"/><path fill="#2f6ff0" d="M192 214h280v20h-280z"/><text x="489" y="230" font-size="19" font-weight="700">14</text>
+<text x="178" y="269" font-size="19" text-anchor="end">TypeScript</text><path fill="#6ba4ff" d="M192 253l7 -7h280l-7 7z"/><path fill="#1a3f8c" d="M472 253l7 -7v20l-7 7z"/><path fill="#2f6ff0" d="M192 253h280v20h-280z"/><text x="489" y="269" font-size="19" font-weight="700">14</text>
+<text x="178" y="308" font-size="19" text-anchor="end">IA et LLM</text><path fill="#6ba4ff" d="M192 292l7 -7h160l-7 7z"/><path fill="#1a3f8c" d="M352 292l7 -7v20l-7 7z"/><path fill="#2f6ff0" d="M192 292h160v20h-160z"/><text x="369" y="308" font-size="19" font-weight="700">8</text>
+<text x="178" y="347" font-size="19" text-anchor="end">JavaScript</text><path fill="#6ba4ff" d="M192 331l7 -7h160l-7 7z"/><path fill="#1a3f8c" d="M352 331l7 -7v20l-7 7z"/><path fill="#2f6ff0" d="M192 331h160v20h-160z"/><text x="369" y="347" font-size="19" font-weight="700">8</text>
+<text x="178" y="386" font-size="19" text-anchor="end">Node.js</text><path fill="#6ba4ff" d="M192 370l7 -7h140l-7 7z"/><path fill="#1a3f8c" d="M332 370l7 -7v20l-7 7z"/><path fill="#2f6ff0" d="M192 370h140v20h-140z"/><text x="349" y="386" font-size="19" font-weight="700">7</text>
+<text x="178" y="425" font-size="19" text-anchor="end">PostgreSQL</text><path fill="#6ba4ff" d="M192 409l7 -7h80l-7 7z"/><path fill="#1a3f8c" d="M272 409l7 -7v20l-7 7z"/><path fill="#2f6ff0" d="M192 409h80v20h-80z"/><text x="289" y="425" font-size="19" font-weight="700">4</text>
+<text x="700" y="70" font-size="28" font-weight="700">Dépôts par langage principal</text>
+<text x="700" y="99" font-size="18" class="d">49 dépôts, dont 47 privés</text>
+<text x="802" y="152" font-size="19" text-anchor="end">TypeScript</text><path fill="#6ba4ff" d="M816 136l7 -7h270l-7 7z"/><path fill="#1a3f8c" d="M1086 136l7 -7v20l-7 7z"/><path fill="#2f6ff0" d="M816 136h270v20h-270z"/><text x="1103" y="152" font-size="19" font-weight="700">37</text>
+<text x="802" y="191" font-size="19" text-anchor="end">JavaScript</text><path fill="#6ba4ff" d="M816 175l7 -7h58.4l-7 7z"/><path fill="#1a3f8c" d="M874.4 175l7 -7v20l-7 7z"/><path fill="#2f6ff0" d="M816 175h58.4v20h-58.4z"/><text x="891.4" y="191" font-size="19" font-weight="700">8</text>
+<text x="802" y="230" font-size="19" text-anchor="end">Java</text><path fill="#6ba4ff" d="M816 214l7 -7h7.3l-7 7z"/><path fill="#1a3f8c" d="M823.3 214l7 -7v20l-7 7z"/><path fill="#2f6ff0" d="M816 214h7.3v20h-7.3z"/><text x="840.3" y="230" font-size="19" font-weight="700">1</text>
+<text x="802" y="269" font-size="19" text-anchor="end">HTML</text><path fill="#6ba4ff" d="M816 253l7 -7h7.3l-7 7z"/><path fill="#1a3f8c" d="M823.3 253l7 -7v20l-7 7z"/><path fill="#2f6ff0" d="M816 253h7.3v20h-7.3z"/><text x="840.3" y="269" font-size="19" font-weight="700">1</text>
+<text x="1150" y="446" font-size="16" class="d" text-anchor="end">Relevé de décembre 2026</text>
+</svg>
